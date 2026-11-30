@@ -257,8 +257,8 @@ const SPLASHES: { day: [string, string][]; night: [string, string][] } = {
 			'From "Snowing, all at once" on "Grip Your Fist, I\'m Heaven Bound" (2022) by Kingfisher/Racing Mount Pleasant.'
 		],
 		[
-			"Mankind will live to die another day",
-			'From "Lindsay Wagner" "in Death Stranding" (2019) by Hideo Kojima'
+			"Mankind will live to die another day.",
+			'Quote by Lindsay Wagner in "Death Stranding" (2019) by Hideo Kojima'
 		]
 	]
 };
